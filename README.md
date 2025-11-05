@@ -80,7 +80,7 @@ Represent design options as vectors $\mathbf{v}$ and priorities as a weight vect
 
 ### Step 1: Indirect Dependencies
 Compute $A^2$ to see 2-hop paths.
-$$A^2 = \begin{pmatrix} 0 & 0 & 1 & 2 \\ 0 & 0 & 0 & 1 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \end{pmatrix}$$
+$A^2 = \begin{pmatrix} 0 & 0 & 1 & 2 \\ 0 & 0 & 0 & 1 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \end{pmatrix}$
 The entry $a_{14}=2$ means the **Gateway** (row 1) indirectly touches **Inventory** (column 4) twice (two different paths).
 
 ### Step 2: Eigenvalue Analysis
