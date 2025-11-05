@@ -2,7 +2,7 @@
 
 **(A Thought Experiment)**
 
-I created this as a thought experiment to explore whether software architecture can be made more *quantifiable* — to support design decisions with data instead of just intuition or heuristics. I prefer to stay anonymous; I’d appreciate feedback, critiques, or extensions to the idea. This is a starting point, not a finished paper.
+I created this as a thought experiment to explore whether software architecture can be made more *quantifiable* — to support design decisions with data instead of just intuition or heuristics. I’d appreciate feedback, critiques, or extensions to the idea. This is a starting point, not a finished paper.
 
 ---
 
